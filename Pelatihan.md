@@ -40,7 +40,7 @@ from sensi.resources.sentiment import kamus_freq
 kamus_frekwensi = kamus_freq(train_x['text'].tolist(), train_y.tolist())
 ```
 
-1. nilai _prior_ dan _likelihood_
+2. nilai _prior_ dan _likelihood_
 
 ```python
 from sensi.resources.sentiment import hitung_likelihood, hitung_prior
@@ -71,7 +71,7 @@ from sensi.resources.sentiment import test_nbc
 hasil_test = test_nbc(test_x['text'].tolist(), test_y.tolist(), log_prior, log_likelihood)
 ```
 
-1. Skor F1
+2. Skor F1
 
 kalkulasi skor F1 dapat dibaca pada [artikel ini](https://scribe.citizen4.eu/analytics-vidhya/confusion-matrix-accuracy-precision-recall-f1-score-ade299cf63cd). Lihat juga:
 
