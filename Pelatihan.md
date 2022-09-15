@@ -61,9 +61,9 @@ predict_nbc(text, log_prior, log_likelihood)
 
 _output_ yang akan diberikan adalah _float_. Untuk penggunaan yang lebih canggih, pengguna dapat melihat contoh _source code_ pada sensi.resources.predictor.
 
-# Pengujian
+# Pengujian model
 
-1. Pengujian sederhana model.
+1. Pengujian sederhana
 
 ```python
 from sensi.resources.sentiment import test_nbc
