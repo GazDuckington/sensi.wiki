@@ -37,7 +37,7 @@ output: float
 
 nilai total prediksi, seperti predict_nbc namun terformat dengan 4 nilai desimal.
 
-```python
+```
 input: string
 output: float
 ```
@@ -46,7 +46,7 @@ output: float
 
 menghitung nilai prediksi per-kalimat (setiap _string_ sebelum tanda titik)
 
-```python
+```
 input: string
 output:
 {
@@ -61,7 +61,7 @@ output:
 
 menghitung nilai sentimen setiap kata dalam suatu kalimat
 
-```python
+```
 input: string
 output:
 [
@@ -89,7 +89,7 @@ output: list of strings
 
 me-normalkan _string_
 
-```python
+```
 input: string
 output: list of strings
 ```
@@ -98,7 +98,7 @@ output: list of strings
 
 menghitung frekwensi _string_
 
-```python
+```
 input: string
 output: list of tuples
 ```
