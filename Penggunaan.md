@@ -72,6 +72,7 @@ output:
     "freq": jumlah kata dalam kalimat
   }
 ]
+```
 
 # sensi.resources.processing
 
